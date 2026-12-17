@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suggérer un lieu - Dakar Découverte</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+    <!-- En-tête -->
+    <header class="bg-blue-900 text-white p-5">
+        <div class="max-w-6xl mx-auto">
+            <h1 class="text-2xl font-bold">Dakar Découverte</h1>
+        </div>
+    </header>
+
+    <!-- Contenu principal -->
+    <main class="max-w-3xl mx-auto px-6 py-12">
+
+        <h2 class="text-3xl font-bold text-blue-900 text-center mb-4">
+            Suggérer un lieu
+        </h2>
+
+        <p class="text-gray-600 text-center mb-8">
+            Vous connaissez un endroit intéressant à Dakar ?
+            Proposez-le pour le faire découvrir aux visiteurs.
+        </p>
+
+        <!-- Le formulaire sera ajouté ici -->
+    <form onsubmit="afficherConfirmation(event)"
+      class="bg-white p-8 rounded-2xl shadow-lg space-y-6">
+
+    <!-- Nom du lieu -->
+    <div>
+        <label class="block font-semibold text-gray-700 mb-2">
+            Nom du lieu
+        </label>
+        <input type="text"
+               placeholder="Ex : Île de Gorée"
+               required
+               class="w-full border border-gray-300 p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+    </div>
+
+    <!-- Catégorie -->
+    <div>
+        <label class="block font-semibold text-gray-700 mb-2">
+            Catégorie du lieu
+        </label>
+        <select required
+                class="w-full border border-gray-300 p-3 rounded-lg">
+            <option value="">Choisir une catégorie</option>
+            <option>Monument</option>
+            <option>Plage</option>
+            <option>Restaurant</option>
+            <option>Musée</option>
+            <option>Parc</option>
+            <option>Autre</option>
+        </select>
+    </div>
+
+    <!-- Adresse -->
+    <div>
+        <label class="block font-semibold text-gray-700 mb-2">
+            Adresse ou localisation
+        </label>
+        <input type="text"
+               placeholder="Ex : Gorée, Dakar"
+               required
+               class="w-full border border-gray-300 p-3 rounded-lg">
+    </div>
+
+    <!-- Description -->
+    <div>
+        <label class="block font-semibold text-gray-700 mb-2">
+            Description du lieu
+        </label>
+        <textarea rows="5"
+                  placeholder="Présentez ce lieu..."
+                  required
+                  class="w-full border border-gray-300 p-3 rounded-lg"></textarea>
+    </div>
+
+    <!-- Nom du proposant -->
+    <div>
+        <label class="block font-semibold text-gray-700 mb-2">
+            Votre nom
+        </label>
+        <input type="text"
+               placeholder="Votre nom"
+               required
+               class="w-full border border-gray-300 p-3 rounded-lg">
+    </div>
+
+    <!-- Email -->
+    <div>
+        <label class="block font-semibold text-gray-700 mb-2">
+            Votre adresse email
+        </label>
+        <input type="email"
+               placeholder="exemple@email.com"
+               required
+               class="w-full border border-gray-300 p-3 rounded-lg">
+    </div>
+
+    <!-- Bouton -->
+    <button type="submit"
+            class="w-full bg-blue-900 text-white py-3 rounded-lg font-bold hover:bg-blue-700 transition">
+        Envoyer la suggestion
+    </button>
+</form>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="bg-blue-900 text-white text-center p-6">
+        <p>© 2026 Dakar Découverte. Tous droits réservés.</p>
+
+        <a href="index.html" class="text-yellow-300 underline">
+            Retour à l'accueil
+        </a>
+    </footer>
+
+    <script>
+    function afficherConfirmation(event) {
+        event.preventDefault();
+
+        alert("Merci ! Votre suggestion a bien été prise en compte pour cette démonstration.");
+    }
+</script>
+</body>
+</html>
